@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+runs/
+*.mp4
+*.mov
+*.zip
+dataset/
+RDD2022*/
+# keep trained weights out of git history unless you use Git LFS
+*.pt
